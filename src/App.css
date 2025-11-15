@@ -1,0 +1,45 @@
+.mainContainer {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 20px;
+}
+
+.password {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 5px;
+
+  input, button{
+    font-size: 16px;
+    padding: 8px;
+    border: 1px solid gray;
+    border-radius: 20px;
+    background-color: #f4f4f4;
+  }
+
+  input {
+    min-width: 398px;
+  }
+
+  button {
+    background-color: blue;
+    color: white;
+    font-weight: bold;
+  }
+}
+
+.bottomSection {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 10px;
+  
+  label {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+  }
+}
